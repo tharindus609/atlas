@@ -20,7 +20,7 @@ portainer.tharindur.dev {
 }
 
 plex.tharindur.dev {
-    reverse_proxy apollo:32400
+    reverse_proxy mac-01:32400
 }
 
 jellyfin.tharindur.dev {
