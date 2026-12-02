@@ -10,19 +10,6 @@ tharindur.dev, www.tharindur.dev {
     }
 }
 
-portainer.tharindur.dev {
-    reverse_proxy bifrost:9443 {
-        transport http {
-            tls
-            tls_insecure_skip_verify
-        }
-    }
-}
-
-mac-plex.tharindur.dev {
-    reverse_proxy mac-01:32400
-}
-
 plex.tharindur.dev {
     reverse_proxy apollo:32400
 }
@@ -41,10 +28,6 @@ sonarr.tharindur.dev {
 
 pihole.tharindur.dev {
     reverse_proxy bifrost:8080
-}
-
-homebridge.tharindur.dev {
-    reverse_proxy bifrost:8581
 }
 
 homeassistant.tharindur.dev {
