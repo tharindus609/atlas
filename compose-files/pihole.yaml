@@ -9,6 +9,9 @@ services:
       - 53:53/udp
       # HTTP frontend
       - 8080:80
+    dns:
+      - 127.0.0.1
+      - 1.1.1.1
     environment:
       TZ: 'Europe/London'
       FTLCONF_dns_listeningMode: 'all'
