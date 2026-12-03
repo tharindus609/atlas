@@ -10,6 +10,7 @@ services:
     environment:
       TZ: 'Europe/London'
       FTLCONF_dns_listeningMode: 'all'
+      FTLCONF_webserver_port: '8080o,8083os,[::]:8080o,[::]:8083os'
     cap_add:
       - NET_ADMIN
     volumes:
