@@ -3,12 +3,7 @@ services:
     container_name: pihole
     image: pihole/pihole:latest
     restart: unless-stopped
-    ports:
-      # DNS
-      - 53:53/tcp
-      - 53:53/udp
-      # HTTP frontend
-      - 8080:80
+    network_mode: host
     dns:
       - 127.0.0.1
       - 1.1.1.1
